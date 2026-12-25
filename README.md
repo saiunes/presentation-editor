@@ -4,7 +4,7 @@
 
 Build a lesson, pitch deck or recorded talk in your browser. The online presentation editor brings slide design, speaker notes, rehearsal and recording into the same project.
 
-Sign in to **SAIUNES** to use the editor in your browser. This repository contains the guide only.
+You can use **SAIUNES** Presentation Editor for free in your browser.
 
 ![Business proposal deck with slide thumbnails, the title slide, and theme and transition controls](https://github.com/user-attachments/assets/09788026-ee49-4232-9c9e-467736556741)
 
