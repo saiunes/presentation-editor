@@ -6,6 +6,10 @@ Build a lesson, pitch deck or recorded talk in your browser. The online presenta
 
 Sign in to **SAIUNES** to use the editor in your browser. This repository contains the guide only.
 
+![Business proposal deck with slide thumbnails, the title slide, and theme and transition controls](https://github.com/user-attachments/assets/09788026-ee49-4232-9c9e-467736556741)
+
+*Business proposal deck with slide thumbnails, the title slide, and theme and transition controls.*
+
 ## Turn a chart into a three-slide lesson
 
 1. Open a template and set a single title layout and theme for the deck.
@@ -13,7 +17,7 @@ Sign in to **SAIUNES** to use the editor in your browser. This repository contai
 3. Duplicate the chart slide, add a callout to one data point and write the explanation in the speaker notes.
 4. Rehearse in presenter view. Export a PDF for the audience or record the narrated lesson.
 
-## Tools and features
+## Online slide design, animation and presentation tools
 
 | Task | What you can do |
 | --- | --- |
@@ -32,6 +36,20 @@ Sign in to **SAIUNES** to use the editor in your browser. This repository contai
 
 > [!TIP]
 > Give the handout its own copy of the deck. Put any essential points from the narration on the slides so the PDF makes sense without the recording.
+
+## What you can make
+
+Build a pitch deck, classroom lesson or webinar. Put presenter notes under slides, rehearse aloud and export a PDF handout for viewers who need a copy.
+
+## Common questions
+
+### Can I open and edit a PowerPoint deck?
+
+Yes. Import PPTX to review and edit the deck. After export, check specialty fonts, transitions and media in the viewer you plan to present from.
+
+### Can I share a deck without asking viewers to edit it?
+
+Export PDF for a fixed handout, standalone HTML for web playback or a supported video format for a recorded talk.
 
 ---
 
